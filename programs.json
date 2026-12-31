@@ -1,0 +1,25 @@
+{
+  "programs": {
+    "microg": {
+      "name": "microG — مشغّل YouTube الذهبي",
+      "version": "7.6.1",
+      "apk": "https://gold.e7ehere.com/dl.php?t=AvBbrcMPURatp299m3weLS9nwz-BBMGtWL8hltb-dzZUMZd22_p98EA0fmEibs7r1GjVdPSuhKU7hE9NnlGhIImXyCWy1q34sC1eLyHc9t4g5oLGxdv4IZQdPOfHqUVTc6dXrLGmCKMgTHgmnqDroh8QX8vhji8oYYdkNNld-sbep8dlp7gmxY-jx1_HuCqoIIbYW-yKgq3L_7XfDndAqDW8CGuF7zfJ7JZWBj6--or9kEvImwuMKmatkQGGApKVJGrTMkNUTdupIzyy_5B7s1I-7A-e_tYvnoewiqqnKT9VEdiz1Pmq9A1d5A&d=eyJ2IjoxLCJhcHAiOjE4MywiZXhwIjoxNzk4NzEyMTQ0LCJldmVudCI6IjI0OTNiZDQ2OTYwOTBiMzk3Mjk4ODVlYjBhNDVjNGUzYWE4NjhjYWViNDZjZTNiYjFjMDVlZjU0ODJkYWNjMDEifQ.Mv4Fs-69-rl8hVfOQug8nFQCQJBERRKJEXz3V0mlbZE",
+      "notes": "مشغّل YouTube الذهبي، يُثبّت أولًا قبل التطبيق الرئيسي.",
+      "sizeMb": 108
+    },
+    "youtubeGold": {
+      "name": "YouTube Gold — YouTube الذهبي بدون إعلانات",
+      "version": "25.5",
+      "apk": "https://gold.e7ehere.com/dl.php?t=AqMP54Li4zII-q9wodCWMH2g2Gh8TgzmHNw9hJlmHVYq1G_Mt75d9k-U-wiAcsSkEuloeOg-A-wV0DzVGRdwz5mog2oyza85gQRNSijGKX3qs8GUhannyxp21IpewfmoxS7eGAE89FZ2yBCDecJI3q-9hfDeNM8xrkyJ2nX844YshZ31jiLus9FxPFEIdiBcHzOr-fiRug6ZK8Ak_B3khRcuufy87Gj0Xm2-JKAZRQZrXMhWl8sJ1kKx2hpd_pa_Hm6-GRsmc7viVFCMxsyOIZUxG2RFdnD0zATaHS86CbTRFiV8RWh6DcX2YImH5YMEbMsd5E0C&d=eyJ2IjoxLCJhcHAiOjE5NywiZXhwIjoxNzk4NzEyMjE4LCJldmVudCI6ImZiYTc2MWNhZWQ3ODA1N2Q4NGE2MDU3NjAzNjIzNTc1ODc0ZmZmYjY3NDAxOWUzNjQxZDczYmRhZmFmMWM4NjMifQ.YYxp_Jbmcaz2RL6T52lFX0J9nhp7jgMfkI6EqsZ6f-0",
+      "notes": "التطبيق الرئيسي، يُثبّت بعد المشغّل microG.",
+      "sizeMb": 229
+    },
+    "newpipe": {
+      "name": "NewPipe — تطبيق شبيه ال YouTube بدون إعلانات",
+      "version": "0.29.4",
+      "apk": "https://archive.newpipe.net/fdroid/repo/NewPipe_v0.29.4.apk",
+      "notes": "تطبيق شبيه ال YouTube بدون إعلانات.",
+      "sizeMb": 17
+    }
+  }
+}
