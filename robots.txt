@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rashid5155-blip.github.io/altarfawi-site/sitemap.xml
