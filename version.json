@@ -1,6 +1,6 @@
 {
-  "version": "1.25",
-  "versionCode": 26,
-  "apk": "https://rashid5155-blip.github.io/altarfawi-site/tarfawi-car-v1.25.apk",
-  "notes": "استبدال NewPipe بـ YouTube Gold في القائمة العلوية: بحث يوتيوب وتشغيل الفيديو داخل إطار العداد مع بقاء البث المباشر."
+  "version": "1.26",
+  "versionCode": 27,
+  "apk": "https://rashid5155-blip.github.io/altarfawi-site/tarfawi-car-v1.26.apk",
+  "notes": "تعيين تطبيق زر القائمة العلوية بالضغط المطوّل: اختر NewPipe أو YouTube Gold ويُحفظ اختيارك، وكلاهما يفتح داخل إطار العداد."
 }
