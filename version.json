@@ -1,6 +1,6 @@
 {
-  "version": "1.30",
-  "versionCode": 31,
-  "apk": "https://rashid5155-blip.github.io/altarfawi-site/tarfawi-car-v1.30.apk",
-  "notes": "تكبير الأذان تلقائيًا عند دخول وقت كل صلاة، مع خيار تشغيله أو إطفائه في قسم أوقات الصلاة بالإعدادات."
+  "version": "1.31",
+  "versionCode": 32,
+  "apk": "https://rashid5155-blip.github.io/altarfawi-site/tarfawi-car-v1.31.apk",
+  "notes": "اختيار المذهب في مواقيت الصلاة من الإعدادات: السني أو الجعفري، وتتحدث المواقيت وتكبير الأذان حسب الاختيار."
 }
