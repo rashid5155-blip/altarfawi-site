@@ -1,6 +1,6 @@
 {
-  "version": "1.47",
-  "versionCode": 48,
-  "apk": "https://rashid5155-blip.github.io/altarfawi-site/tarfawi-car-v1.47.apk",
-  "notes": "إصلاح الشاشة الزرقاء عند الإقلاع: صورة الشعار بكامل الشاشة من أول لحظة ثم الواجهة الرئيسية، دون شاشة فارغة. بقية مواصفات 1.46 كما هي."
+  "version": "1.48",
+  "versionCode": 49,
+  "apk": "https://rashid5155-blip.github.io/altarfawi-site/tarfawi-car-v1.48.apk",
+  "notes": "إصلاح تعليق شاشة الشعار عند الإقلاع: صورة الشعار تظهر ثواني ثم تختفي حتمًا وتظهر الواجهة، بحد أقصى أقل من 4 ثوانٍ. بقية مواصفات 1.47 كما هي."
 }
