@@ -1,6 +1,6 @@
 {
-  "version": "1.29",
-  "versionCode": 30,
-  "apk": "https://rashid5155-blip.github.io/altarfawi-site/tarfawi-car-v1.29.apk",
-  "notes": "إعدادات أوقات الصلاة والمباريات والدوري كلٌّ على حدة، أيقونات وخط أجمل، قسم التطبيق الافتراضي، ولوحة تعيين عند أول تنصيب دون أرقام."
+  "version": "1.30",
+  "versionCode": 31,
+  "apk": "https://rashid5155-blip.github.io/altarfawi-site/tarfawi-car-v1.30.apk",
+  "notes": "تكبير الأذان تلقائيًا عند دخول وقت كل صلاة، مع خيار تشغيله أو إطفائه في قسم أوقات الصلاة بالإعدادات."
 }
