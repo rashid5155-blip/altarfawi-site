@@ -1,6 +1,6 @@
 {
-  "version": "1.64",
-  "versionCode": 66,
-  "apk": "https://rashid5155-blip.github.io/altarfawi-site/tarfawi-car-v1.64.apk",
-  "notes": "إصلاح GPS مع العداد بمستمع موقع أصلي يغذي السرعة مباشرة، مع بقاء شعار الشركة وإصلاح الفيديو والشاشة البيضاء."
+  "version": "1.65",
+  "versionCode": 67,
+  "apk": "https://rashid5155-blip.github.io/altarfawi-site/tarfawi-car-v1.65.apk",
+  "notes": "إصلاح تعليق عداد GPS على رقم واحد: كل قراءة جديدة تحدّث السرعة فورًا وتنزل لصفر عند الوقوف."
 }
