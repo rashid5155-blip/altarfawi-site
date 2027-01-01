@@ -1,6 +1,6 @@
 {
-  "version": "1.65",
-  "versionCode": 67,
-  "apk": "https://rashid5155-blip.github.io/altarfawi-site/tarfawi-car-v1.65.apk",
-  "notes": "إصلاح تعليق عداد GPS على رقم واحد: كل قراءة جديدة تحدّث السرعة فورًا وتنزل لصفر عند الوقوف."
+  "version": "1.66",
+  "versionCode": 68,
+  "apk": "https://rashid5155-blip.github.io/altarfawi-site/tarfawi-car-v1.66.apk",
+  "notes": "حركة عداد GPS سلسة ومباشرة بين القراءات دون تقطيع أو تعليق."
 }
