@@ -1,6 +1,6 @@
 {
-  "version": "1.61",
-  "versionCode": 63,
-  "apk": "https://rashid5155-blip.github.io/altarfawi-site/tarfawi-car-v1.61.apk",
-  "notes": "المقطع يملأ إطار العداد كاملًا عند التشغيل مع زر إغلاق صغير للرجوع للنتائج، وبقاء إصلاح الشاشة البيضاء والنتيجة الحية وحذف YouTube Gold والمساعد الصوتي."
+  "version": "1.62",
+  "versionCode": 64,
+  "apk": "https://rashid5155-blip.github.io/altarfawi-site/tarfawi-car-v1.62.apk",
+  "notes": "إظهار صورة الفيديو المتحركة داخل إطار العداد مع زر إغلاق صغير، وبقاء إصلاح الشاشة البيضاء والنتيجة الحية وتوافق الشاشة القديمة."
 }
