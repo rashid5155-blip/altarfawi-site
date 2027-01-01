@@ -1,6 +1,6 @@
 {
-  "version": "1.60",
-  "versionCode": 62,
-  "apk": "https://rashid5155-blip.github.io/altarfawi-site/tarfawi-car-v1.60.apk",
-  "notes": "إصلاح الشاشة البيضاء وضبط الساعة واللوحة، نتيجة دوري روشن الحية للفريق المفضل، تشغيل فيديو NewPipe داخل الإطار، وحذف YouTube Gold والمساعد الصوتي."
+  "version": "1.61",
+  "versionCode": 63,
+  "apk": "https://rashid5155-blip.github.io/altarfawi-site/tarfawi-car-v1.61.apk",
+  "notes": "المقطع يملأ إطار العداد كاملًا عند التشغيل مع زر إغلاق صغير للرجوع للنتائج، وبقاء إصلاح الشاشة البيضاء والنتيجة الحية وحذف YouTube Gold والمساعد الصوتي."
 }
