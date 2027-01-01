@@ -1,6 +1,6 @@
 {
-  "version": "1.66",
-  "versionCode": 68,
-  "apk": "https://rashid5155-blip.github.io/altarfawi-site/tarfawi-car-v1.66.apk",
-  "notes": "حركة عداد GPS سلسة ومباشرة بين القراءات دون تقطيع أو تعليق."
+  "version": "1.67",
+  "versionCode": 69,
+  "apk": "https://rashid5155-blip.github.io/altarfawi-site/tarfawi-car-v1.67.apk",
+  "notes": "دفع سرعة GPS مباشرة إلى العداد كل 200ms دون انتظار تحديث الدقيقة، مع مؤشر GPS صغير."
 }
