@@ -1,6 +1,6 @@
 {
-  "version": "1.71",
-  "versionCode": 73,
-  "apk": "https://rashid5155-blip.github.io/altarfawi-site/tarfawi-car-v1.71.apk",
-  "notes": "اللوحة منسقة داخل كل عداد، والصفر فوق السيارة هو الرقم المتحرك، والإبرة خلف السيارة."
+  "version": "1.72",
+  "versionCode": 74,
+  "apk": "https://rashid5155-blip.github.io/altarfawi-site/tarfawi-car-v1.72.apk",
+  "notes": "حركة العداد كالمقطع: قطعة متوهجة تسافر على القوس والرقم فوق السيارة متزامن، وتشتد الحركة مع السرعة."
 }
