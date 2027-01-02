@@ -1,6 +1,6 @@
 {
-  "version": "1.82",
-  "versionCode": 84,
-  "apk": "https://rashid5155-blip.github.io/altarfawi-site/tarfawi-car-v1.82.apk",
-  "notes": "شفافية العداد مضبوطة والخلفية تظهر حوله وفي زوايا إطاره."
+  "version": "1.83",
+  "versionCode": 85,
+  "apk": "https://rashid5155-blip.github.io/altarfawi-site/tarfawi-car-v1.83.apk",
+  "notes": "الرقم ثابت دون نبض، داخل العداد شفاف فوق الخلفية الأساسية، والراديو يفتح محل العداد بإخفاء وإغلاق."
 }
