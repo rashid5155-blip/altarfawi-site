@@ -1,6 +1,6 @@
 {
-  "version": "1.83",
-  "versionCode": 85,
-  "apk": "https://rashid5155-blip.github.io/altarfawi-site/tarfawi-car-v1.83.apk",
-  "notes": "الرقم ثابت دون نبض، داخل العداد شفاف فوق الخلفية الأساسية، والراديو يفتح محل العداد بإخفاء وإغلاق."
+  "version": "1.84",
+  "versionCode": 86,
+  "apk": "https://rashid5155-blip.github.io/altarfawi-site/tarfawi-car-v1.84.apk",
+  "notes": "قوس العداد كامل من الصفر إلى 260 بجودة أصلية، حذف الخط الأخضر الزائد، المجلد يفتح مدير الملفات والسماعة لمستوى الصوت."
 }
