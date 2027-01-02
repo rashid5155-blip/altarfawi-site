@@ -1,6 +1,6 @@
 {
-  "version": "1.76",
-  "versionCode": 78,
-  "apk": "https://rashid5155-blip.github.io/altarfawi-site/tarfawi-car-v1.76.apk",
-  "notes": "غطاء الصفر مضبوط لا يغطي أرقام التدريج، وزر استعادة الافتراضي في أشكال العداد."
+  "version": "1.77",
+  "versionCode": 79,
+  "apk": "https://rashid5155-blip.github.io/altarfawi-site/tarfawi-car-v1.77.apk",
+  "notes": "أُزيل الصفر الأصلي من صور العدادات، والرقم الحي وحده يتحرك في موضعه."
 }
